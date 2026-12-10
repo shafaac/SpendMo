@@ -1,0 +1,2 @@
+# SpendMo
+Pencatat pengeluaran
